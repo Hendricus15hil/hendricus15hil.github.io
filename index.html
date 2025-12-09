@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Made to Design B.V.</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            background: #f3f2ee;
+            color: #333;
+        }
+
+        /* ------- NAVIGATION ------- */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: #e6dfd5;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 15px 30px;
+            display: flex;
+            gap: 40px;
+            justify-content: flex-end;
+        }
+        nav ul li a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #4a3826;
+            font-size: 15px;
+        }
+
+        /* ------- HERO SECTION ------- */
+        .hero {
+            height: 100vh;
+            background-image: url('https://plus.unsplash.com/premium_photo-1680296669146-b6c258cbc62d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.35); /* затемнение уменьшено */
+        }
+        .hero-content {
+            position: relative;
+            color: #ffffff;
+            padding: 40px 50px;
+            max-width: 850px;
+
+            /* стеклянный блок */
+            background: rgba(0,0,0,0.35);
+            backdrop-filter: blur(4px);
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+        .hero-content h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.65);
+        }
+        .hero-content p {
+            font-size: 22px;
+            line-height: 1.6;
+            color: #f7f7f7;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+        }
+
+        /* ------- GENERIC BLOCKS ------- */
+        section {
+            padding: 100px 80px;
+            text-align: center;
+        }
+        h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #4a3826;
+            text-shadow: 0 2px 2px rgba(0,0,0,0.15);
+        }
+        .content-box {
+            max-width: 900px;
+            margin: auto;
+            font-size: 19px;
+            line-height: 1.6;
+        }
+
+        /* ------- GRID SECTIONS ------- */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .card {
+            background: #fdfbf8;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+            text-align: left;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #4a3826;
+        }
+
+        /* ------- CONTACT SECTIONS ------- */
+        .contact-section {
+            background: #e9e3da;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px;
+        }
+        .contact-inner {
+            display: flex;
+            gap: 80px;
+            align-items: flex-start;
+        }
+        form {
+            background: #fdfbf8;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+            width: 300px;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #c9b9a7;
+            font-size: 15px;
+        }
+        form button {
+            width: 100%;
+            padding: 12px;
+            background: #4a3826;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* ------- FOOTER ------- */
+        footer {
+            background: #4a3826;
+            color: #f8f5f0;
+            text-align: center;
+            padding: 25px;
+        }
+
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Diensten</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Made to Design B.V.</h1>
+        <p>
+            Wij creëren unieke leefruimtes waarin comfort, stijl en doordachte functionaliteit samenkomen. 
+            Met expertise in zowel interieurdiensten als vastgoedadvies begeleiden we klanten die meer zoeken dan een standaard oplossing — wij bouwen aan ruimtes met karakter en toekomstwaarde.
+        </p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Wie Wij Echt Zijn</h2>
+    <div class="content-box">
+        <p>
+            Made to Design B.V. combineert creatief design met strategisch vastgoedadvies. 
+            We analyseren de behoeften van onze klanten en vertalen die naar sterke, praktische en visueel aansprekende woonoplossingen. 
+            Of het nu gaat om herinrichting, ontwerp of waardeverhogende vastgoedoptimalisatie — wij werken vanuit een duidelijke visie en met veel aandacht voor detail. 
+            Het doel is altijd hetzelfde: ruimtes creëren die mooi ogen, logisch voelen en waarde toevoegen aan het leven én aan de markt.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Onze Expertise, Jouw Resultaat</h2>
+
+    <div class="grid-3">
+        <div class="card">
+            <h3>Interieur & House Design</h3>
+            <p>
+                Wij ontwerpen leefruimtes waarin harmonie, sfeer en functionaliteit samenkomen. 
+                Elk detail wordt afgestemd op jouw levensstijl en esthetische voorkeuren. 
+                Ons doel: een ruimte creëren die je dagelijks energie en comfort geeft.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Vastgoedconsultancy</h3>
+            <p>
+                We analyseren het vastgoedpotentieel van woningen en projecten en helpen klanten slimme keuzes te maken. 
+                Of het nu gaat om aankoop, verkoop of investering — wij zorgen voor inzicht en strategische richting. 
+                Zo ontstaat een solide basis voor iedere vastgoedbeslissing.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Ruimtelijke Optimalisatie</h3>
+            <p>
+                Wij herstructureren woningen en ruimtes om hun gebruikswaarde én marktwaarde te maximaliseren. 
+                Perfect voor verkoopvoorbereiding, renovatie of leefcomfort. 
+                Door slimme indelingen ontstaat een ruimte die klopt in elke vierkante meter.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section id="advantages">
+    <h2>Waarom Klanten Voor Ons Kiezen</h2>
+
+    <div class="grid-3">
+        <div class="card">
+            <h3>Diepgaande Marktkennis</h3>
+            <p>
+                Dankzij onze kennis van design en vastgoed kunnen we klanten begeleiden met realistische, waardevolle inzichten die écht het verschil maken.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Volledig Maatwerk</h3>
+            <p>
+                Wij ontwerpen niet zomaar ruimtes — we creëren oplossingen die volledig afgestemd zijn op de unieke behoeften en doelen van de klant.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Persoonlijke Begeleiding</h3>
+            <p>
+                Heldere communicatie, zorgvuldige opvolging en betrokkenheid in elke fase zorgen voor een soepel en betrouwbaar proces.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <h2>Ons Proces in 3 Fasen</h2>
+
+    <div class="grid-3">
+        <div class="card">
+            <h3>1. Analyse & Inspiratie</h3>
+            <p>We verkennen de wensen, bekijken het ruimtepotentieel en bepalen de richting voor ontwerp of advies.</p>
+        </div>
+
+        <div class="card">
+            <h3>2. Concept & Ontwerp</h3>
+            <p>We creëren een volledig concept dat stijl, functionaliteit en ruimtelijke logica combineert tot één sterk plan.</p>
+        </div>
+
+        <div class="card">
+            <h3>3. Uitvoering & Begeleiding</h3>
+            <p>We ondersteunen het volledige traject tot afronding en zorgen ervoor dat het eindresultaat klopt tot in elk detail.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+    <div class="contact-inner">
+        <div>
+            <h2>Laten We in Contact Komen</h2>
+            <p>
+                Heb je vragen of wil je weten wat wij voor jouw project kunnen betekenen? 
+                Neem gerust contact met ons op — wij denken graag met je mee en reageren altijd snel. 
+                Samen creëren we een ruimte of vastgoedstrategie die perfect past bij jouw doelen.
+            </p>
+
+            <p><strong>Email:</strong> team@madetodesign.agency</p>
+            <p><strong>Adres:</strong> Remiseweg 12, 1251 HW, Laren NH</p>
+        </div>
+
+        <form>
+            <h3>Contactformulier</h3>
+            <input type="text" placeholder="Naam">
+            <input type="email" placeholder="E-mail">
+            <textarea rows="4" placeholder="Bericht"></textarea>
+            <button type="submit">Verzenden</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Made to Design B.V. — Alle rechten voorbehouden.
+</footer>
+
+</body>
+</html>
